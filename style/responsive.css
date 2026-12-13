@@ -35,6 +35,15 @@
   section {
     margin-bottom: 36px;
   }
+  .contact-section {
+    flex-direction: column;
+    margin-top: 36px;
+    align-items: stretch;
+    padding: 36px;
+  }
+  .contact-form {
+    padding: 36px;
+  }
 }
 @media (max-width: 580px) {
   header {
@@ -60,5 +69,8 @@
   h1 {
     font-size: 24px;
     text-align: center;
+  }
+  .contact-form {
+    padding: 12px;
   }
 }
